@@ -2,6 +2,13 @@
 #!desc=❌
 
 [Rule]
+DOMAIN-SUFFIX,dns.google.com,REJECT
+DOMAIN-SUFFIX,dns.google,REJECT
+IP-CIDR,8.8.4.4/32,REJECT
+IP-CIDR,8.8.8.8/32,REJECT
+DOMAIN-SUFFIX,auth.gateway.hnetwork-live.com,REJECT
+DOMAIN-SUFFIX,ads-api.x.com,REJECT
+DOMAIN-SUFFIX,variations.brave.com,REJECT
 DOMAIN-SUFFIX,faphouse.com,REJECT
 DOMAIN-SUFFIX,cs.luckyorange.net,REJECT
 DOMAIN-SUFFIX,data.mistat.xiaomi.com,REJECT
