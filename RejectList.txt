@@ -2,6 +2,7 @@
 #!desc=❌
 
 [Rule]
+DOMAIN-SUFFIX,collector.xhamster.com,REJECT
 DOMAIN-SUFFIX,trafficstars.com,REJECT
 DOMAIN-SUFFIX,xhamsterlive.com,REJECT
 DOMAIN-SUFFIX,dns.google.com,REJECT
