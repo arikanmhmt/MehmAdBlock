@@ -2,6 +2,7 @@
 #!desc=❌
 
 [Rule]
+DOMAIN-SUFFIX,xhamsterlive.com,REJECT
 DOMAIN-SUFFIX,dns.google.com,REJECT
 DOMAIN-SUFFIX,dns.google,REJECT
 IP-CIDR,8.8.4.4/32,REJECT
