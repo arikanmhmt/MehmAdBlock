@@ -2,6 +2,7 @@
 #!desc=✅
 
 [Rule]
+DOMAIN-SUFFIX,collector.xhamster.com,PROXY
 DOMAIN-SUFFIX,cdn.adguard.info,PROXY
 DOMAIN-SUFFIX,web.grindr.com,PROXY
 DOMAIN-SUFFIX,t.co,PROXY
