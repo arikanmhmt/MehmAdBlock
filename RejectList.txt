@@ -2,6 +2,7 @@
 #!desc=❌
 
 [Rule]
+DOMAIN-SUFFIX,faphouse.com,REJECT
 DOMAIN-SUFFIX,cs.luckyorange.net,REJECT
 DOMAIN-SUFFIX,data.mistat.xiaomi.com,REJECT
 DOMAIN-SUFFIX,an.yandex.ru,REJECT
