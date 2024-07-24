@@ -2,6 +2,13 @@
 #!desc=✅
 
 [Rule]
+DOMAIN-SUFFIX,xhcdn.com,PROXY
+DOMAIN-SUFFIX,xhamster.com,PROXY
+DOMAIN-SUFFIX,sacdnssedge.com,PROXY
+DOMAIN-SUFFIX,pornone.com,PROXY
+DOMAIN-SUFFIX,gay4porn.com,PROXY
+DOMAIN-SUFFIX,homo.xxx,PROXY
+DOMAIN-SUFFIX,gayporn.video,PROXY
 DOMAIN-SUFFIX,pornhub.org,PROXY
 DOMAIN-SUFFIX,cdn.adguard.info,PROXY
 DOMAIN-SUFFIX,web.grindr.com,PROXY
@@ -88,7 +95,5 @@ DOMAIN-SUFFIX,vcdn03.machotube.tv,PROXY
 DOMAIN-SUFFIX,video-delivery.net,PROXY
 DOMAIN-SUFFIX,vk.com,PROXY
 DOMAIN-SUFFIX,vkuser.net,PROXY
-DOMAIN-SUFFIX,xhamster.com,PROXY,
-DOMAIN-SUFFIX,xhcdn.com,PROXY
 DOMAIN-SUFFIX,xhpingcdn.com,PROXY
 DOMAIN-SUFFIX,yeswegays.com,PROXY
