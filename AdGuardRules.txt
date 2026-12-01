@@ -1,11 +1,21 @@
 [Adblock Plus 2.0]
-! Version: 2.7
+! Version: 2.8
 ! Title: Rules
 ! Description: 
 ! Last modified: 
 ! Expires: 4 days (update frequency)
 ! Homepage: 
 ! 
+||det-ta-g7g.amazon.com^
+||filebin.net^
+||tracking.ibm.uber.com^
+||tubestatic.usco1621-b.com^
+||url.jetpacglobal.com^
+||vts.zohopublic.com^
+||wm.wrenletbane.cfd^
+||www.clarity.ms^
+||www.file.io^
+||www.kisa.link^
 ||hba5.hepsiburada.com^
 ||vy.polentacamacan.cyou^
 ||www.degavxiubxyya.com^
